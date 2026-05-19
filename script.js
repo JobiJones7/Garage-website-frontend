@@ -49,7 +49,7 @@ form.addEventListener('submit',async function(e) {
   };
 
   const result = await 
-  fetch("http://localhost:3000/contact",{
+  fetch("http://localhost:10000/contact",{
 
     method:"POST",
 
