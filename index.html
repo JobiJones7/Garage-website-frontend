@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Walter Auto Garage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Walter<span>Auto</span>Garage</div>
+    <nav>
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span><span></span><span></span>
+      </div>
+      <ul id="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Your Trusted <span>Auto Repair</span> Partner</h1>
+    <p>Expert service for your vehicle – quality work, fair prices, and a smile.</p>
+    <a href="#contact" class="btn">Book Appointment</a>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+         <div class="icon">🔧</div>
+        <h3>Oil Change</h3>
+        <p>Keep your engine running smooth with regular oil changes.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🛞</div>
+        <h3>Brake Service</h3>
+        <p>Safety first – we inspect and replace brakes.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">⚙️</div>
+        <h3>Engine Diagnostics</h3>
+        <p>Advanced tools to pinpoint any engine issue.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">❄️</div>
+        <h3>AC Repair</h3>
+        <p>Stay cool with professional AC diagnostics and repair.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🔩</div>
+        <h3>Tire Services</h3>
+        <p>Rotation, balancing, and new tires for a safe ride.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🔋</div>
+        <h3>Battery & Electrical</h3>
+        <p>Battery testing, replacement, and electrical system checks.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Walter Auto Garage</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p>With over 20 years of experience, Walter Auto Garage is your local family‑run shop. We treat every car like it’s our own – honest diagnostics, transparent pricing, and work done right the first time.</p>
+        <p>Our certified technicians use the latest equipment to service all makes and models. From routine maintenance to major repairs, we’ve got you covered.</p>
+        <a href="#contact" class="btn">Get in Touch</a>
+      </div>
+      <div class="about-image">
+          <img src="download.webp" alt="Car image">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>📍 Near Paul Bakery , Eldoret Town</p>
+        <p>📞 (+254) 0720829775</p>
+        <p>✉️ walteropiyo@gmail.com</p>
+        <p>🕒 Mon–Fri: 8am–6pm | Sat: 9am–5pm</p>
+      </div>
+      <div class="contact-form">
+        <form id="contact-form">
+          <input type="text" id="name" placeholder="Your Name" required>
+          <input type="email" id="email" placeholder="Email" required>
+          <input type="tel" id="phone" placeholder="Phone (optional)">
+          <textarea id="message" placeholder="How can we help?" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+        <div id="form-feedback"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>2025 Walter Auto Garage. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
