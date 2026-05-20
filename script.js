@@ -49,7 +49,7 @@ form.addEventListener('submit',async function(e) {
   };
 
   const result = await 
-  fetch("http://localhost:10000/contact",{
+  fetch("https://Garage-website-backend.onrender.com/contact",{
 
     method:"POST",
 
